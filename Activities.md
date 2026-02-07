@@ -8,6 +8,6 @@
 
 ## 2. Product Vision Board
 
-|Vision|aaaaaaaaaaaaaaaaaa|
+|Vision| | | |
 |-----------|-----------|-----------|-----------|
 |Target Group|Needs|Product|Bussines Goals|
