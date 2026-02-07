@@ -11,3 +11,8 @@
 |Vision| | | |
 |-----------|-----------|-----------|-----------|
 |Target Group|Needs|Product|Bussines Goals|
+
+### 3. Flow Chart
+
+![Diagrama sin título (1) jpg](https://github.com/user-attachments/assets/d8083ca4-b926-45b2-b9e5-08a28763396d)
+
