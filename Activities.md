@@ -56,5 +56,5 @@
 
 #### 4. Diagram Chart
 
-<img width="1513" height="1300" alt="diagrama de clases drawio" src="https://github.com/user-attachments/assets/1f091bd9-efa8-429f-b959-fbf00a26d23e" />
+<img width="1513" height="1100" alt="diagrama de clases drawio" src="https://github.com/user-attachments/assets/1f091bd9-efa8-429f-b959-fbf00a26d23e" />
 
