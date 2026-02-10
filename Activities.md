@@ -8,10 +8,46 @@
 
 ## 2. Product Vision Board
 
-| Vision | 
-|--------|
-| StayHome is a web application that facilitates communication between property owners and potential tenants or buyers, providing services for both short-term and long-term rentals, as well as property sales. StayHome connects property owners with prospective buyers and renters through a practical and intuitive platform that simplifies the processes of renting, buying, and selling real estate. The application enables direct communication between owners, buyers, and tenants, allowing them to make inquiries and receive personalized recommendations based on user preferences. |  
-| Target Group | Needs | Product | Business Goals |
+<table>
+  <!-- VISION ROW -->
+  <tr>
+    <th style="width:15%; text-align:left;">Vision</th>
+    <td colspan="4">
+      StayHome is a web application that provides communication between property owners and potential tenants or buyers, providing services for both short-term and long-term rentals, as well as property sales. StayHome connects property owners with prospective buyers and renters through a practical and intuitive platform that simplifies the processes of renting, buying, and selling real estate. The application enables direct communication between owners, buyers, and tenants, allowing them to make inquiries and receive personalized recommendations based on user preferences.
+    </td>
+  </tr>
+
+  <!-- HEADER ROW -->
+  <tr>
+    <th>Target Group</th>
+    <th>Needs</th>
+    <th>Product</th>
+    <th>Business Goals</th>
+  </tr>
+
+  <!-- CONTENT ROW -->
+  <tr>
+    <td>
+      Property owners, tenants, and home buyers looking for an easy and reliable way to rent, buy, or sell properties online.
+    </td>
+    <td>
+      • Easy property search<br>
+      • Direct communication with owners<br>
+      • Trust and transparency<br>
+      • Personalized recommendations
+    </td>
+    <td>
+      Web application with property listings, messaging system, filters, and smart recommendations to simplify renting and selling real estate.
+    </td>
+    <td>
+      • Generate revenue through commissions or subscriptions<br>
+      • Increase market reach<br>
+      • Build a trusted digital real estate platform<br>
+      • Improve customer satisfaction
+    </td>
+  </tr>
+</table>
+
 
 
 ### 3. Flow Chart
