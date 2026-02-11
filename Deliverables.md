@@ -1,6 +1,9 @@
 # 1. Entregable # 1 – Arquitectura MVC
 
 ## 1.1 Logo Equipo
+   
+<img width="752" height="439" alt="image" src="https://github.com/user-attachments/assets/1a3e2286-d712-4d0f-a180-d9018a428073" />
+
 
 ### 1.2 Modelo Verbal Definitivo
 
