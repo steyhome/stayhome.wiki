@@ -52,7 +52,34 @@
 
 |    ID   |   Functionality / Characteristic |    Priority|
 |-----------|-----------|-----------|
-| FR1     | Log in   | Must |
+| FR1    | Log in   | Must |
+|FR2     | Log Out | Must| 
+|FR3     | Authentication Error| Must |
+|FR4     | To Search | Must |
+|FR5     | To Crete  | Must |
+|FR6     | To Delete | Must |
+|FR7     | To show   | Must |
+|FR8     | Create User | Must |
+|FR9     | Edit User Profile | Must |
+|FR10    | Edit Landlord Profile | Must |
+|FR11    | Edit Property | Must |
+|FR12    | Field Verification | Must |
+|FR13    | Search By Location | Could |
+|Fr14    | Search By Name |
+|Fr15    | Search By Date |
+|Fr16    | Search By Key Word|
+|FR17    | Recommend Places |
+|FR18    | Wish list |
+|FR19    | Add To Favorite | 
+|FR20    | Chat | Must |
+|FR21    | Request Lease |
+|FR22    | Request Purchase |
+|FR23    | I.D Verification |
+|FR24    | Decline or Accept Request|
+|FR25    | Consult The Status Of The Request | 
+
+
+
 
 #### 4. Flow Diagram
 
