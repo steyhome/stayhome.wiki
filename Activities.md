@@ -48,13 +48,17 @@
   </tr>
 </table>
 
+### 3. Requirements Prioritisation (MoSCoW)
 
+|    ID   |   Functionality / Characteristic |    Priority|
+|-----------|-----------|-----------|
+| FR1     | Log in   | Must |
 
-### 3. Flow Diagram
+#### 4. Flow Diagram
 
 ![Diagrama sin título (1) jpg](https://github.com/user-attachments/assets/d8083ca4-b926-45b2-b9e5-08a28763396d)
 
-#### 4. Class Diagram
+##### 5. Class Diagram
 
 <img width="1513" height="1100" alt="diagrama de clases drawio" src="https://github.com/user-attachments/assets/1f091bd9-efa8-429f-b959-fbf00a26d23e" />
 
