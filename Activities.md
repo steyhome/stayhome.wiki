@@ -52,31 +52,41 @@
 
 |    ID   |   Functionality / Characteristic |    Priority|
 |-----------|-----------|-----------|
-| FR1    | Log in   | Must |
-|FR2     | Log Out | Must| 
-|FR3     | Authentication Error| Must |
-|FR4     | To Search | Must |
-|FR5     | To Crete  | Must |
-|FR6     | To Delete | Must |
-|FR7     | To show   | Must |
-|FR8     | Create User | Must |
-|FR9     | Edit User Profile | Must |
-|FR10    | Edit Landlord Profile | Must |
-|FR11    | Edit Property | Must |
-|FR12    | Field Verification | Must |
-|FR13    | Search By Location | Could |
-|Fr14    | Search By Name |
-|Fr15    | Search By Date |
-|Fr16    | Search By Key Word|
-|FR17    | Recommend Places |
-|FR18    | Wish list |
-|FR19    | Add To Favorite | 
-|FR20    | Chat | Must |
-|FR21    | Request Lease |
-|FR22    | Request Purchase |
-|FR23    | I.D Verification |
-|FR24    | Decline or Accept Request|
-|FR25    | Consult The Status Of The Request | 
+| FR1    | User Registration (Tenant / Buyer / Property Owner) | Must |
+| FR2     | Log In  | Must |
+| FR3     | Authentication Validation and Error Handling | Must |
+| FR4     | Log Out | Must |
+| FR5     | Edit User Profile | Must |
+| FR6     | Edit Landlord Profile | Must |
+| FR7     | Identity Verification Process | Must |
+| FR8     | Mandatory Field Validation | Must |
+| FR9     | Password Recovery via Email | Should |
+| FR10    | Create Property Listing | Must |
+| FR11    | Edit Property Listing | Must |
+| FR12    | Delete Property Listing | Must |
+| FR13    | Display Complete Property Information | Must |
+| FR14    | Categorization by Rental Type | Must |
+| FR15    | Property Search | Must |
+| FR16    | Filter by Location | Must |
+| FR17    | Filter by Price Range | Should |
+| FR18    | Filter by Availability Date | Must |
+| FR19    | Keyword-Based Search | Should |
+| FR20    | Personalized Property Recommendations | Could |
+| FR21    | Integrated Chat | Must |
+| FR22    | Request Lease | Must |
+| FR23    | Request Property Purchase | Must |
+| FR24    | Accept or Decline Requests | Must |
+| FR25    | Track Request Status | Must |
+| FR26    | Request Status Notifications | Should |
+| FR27    | Add Property to Wishlist | Should |
+| FR28    | Mark Property as Favorite | Should |
+| FR29    | View Interaction and Request History | Could |
+| NFR1    | Role-Based Access Control (RBAC) | Must |
+| NFR2    | Restriction for Unverified Users | Must |
+| NFR3    | Compliance with Data Protection Regulations | Must |
+| NFR4    | Terms and Conditions & Privacy Policy Acceptance | Must |
+| NFR5    | Responsive Design (Desktop & Mobile) | Must |
+| NFR6    | Intuitive User Interface | Must |
 
 #### 4. Requirements Specification
 
