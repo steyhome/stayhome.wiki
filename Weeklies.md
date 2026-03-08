@@ -24,7 +24,7 @@
 
 | Date | Progress |
 |------|-----------|
-|Tuesday, March 3 | - All the requirements assigned to each team member for the sprint were successfully completed.- There was a delay of one to two days in some tasks, but it did not significantly affect the progress of the sprint.- Fixed the errors that were identified during the development of the sprint.- Reviewed and distributed the requirements for the next sprint among the team members.- Standardized the codebase language, changing parts that were written in Spanish to English to maintain consistency.- Implemented several logic fixes related to the login, logout, and access permissions for the client dashboard and owner dashboard.
+|Tuesday, March 3 | - All the requirements assigned to each team member for the sprint were successfully completed.<br>- There was a delay of one to two days in some tasks, but it did not significantly affect the progress of the sprint.<br>- Fixed the errors that were identified during the development of the sprint.<br>- Reviewed and distributed the requirements for the next sprint among the team members.<br>- Standardized the codebase language, changing parts that were written in Spanish to English to maintain consistency.<br>- Implemented several logic fixes related to the login, logout, and access permissions for the client dashboard and owner dashboard.
 
 <img width="453" height="239" alt="image" src="https://github.com/user-attachments/assets/fe470435-c0a2-4481-8abc-a0b277d8d93a" />
 
