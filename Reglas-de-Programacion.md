@@ -1,4 +1,4 @@
-## Estas reglas son obligatorias para todos los integrantes del equipo del proyecto StayHome.
+** Estas reglas son obligatorias para todos los integrantes del equipo del proyecto StayHome.**
 
 ### Reglas para Modelos (models.py)
 
