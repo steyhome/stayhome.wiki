@@ -16,5 +16,9 @@ StayHome is a web application that provides communication between property owner
 
 [Reglas de programacion](Reglas-de-Programacion)
 
+[Funcionalidades interesantes](Funcionalidades-Interesantes)
+
+[Pantallazos](pantallazos)
+
 
 
