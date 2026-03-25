@@ -11,7 +11,8 @@ StayHome is a web application that provides communication between property owner
 
 ## 3. Diagrama De Clases
 
-<img width="1513" height="1100" alt="diagrama de clases drawio" src="https://github.com/user-attachments/assets/ffccc440-8e9a-4e2e-81ee-030191700f15" />
+<img width="1372" height="889" alt="diagrama_inmobiliaria drawio (1)" src="https://github.com/user-attachments/assets/5356cee2-ba88-4c6d-90a3-7714f1e49f8b" />
+
 
 ## 4. Diagrama De Arquitectura
 
