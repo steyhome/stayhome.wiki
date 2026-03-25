@@ -150,7 +150,8 @@
 
 ##### 5. Flow Diagram
 
-![Diagrama sin título (1) jpg](https://github.com/user-attachments/assets/d8083ca4-b926-45b2-b9e5-08a28763396d)
+<img width="1531" height="1222" alt="Untitled Diagram drawio" src="https://github.com/user-attachments/assets/96532b6c-bd9e-4e00-937f-652c91dd27c5" />
+
 
 ###### 6. Class Diagram
 
