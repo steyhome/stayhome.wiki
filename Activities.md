@@ -155,5 +155,4 @@
 
 ###### 6. Class Diagram
 
-<img width="1513" height="1100" alt="diagrama de clases drawio" src="https://github.com/user-attachments/assets/1f091bd9-efa8-429f-b959-fbf00a26d23e" />
-
+<img width="1372" height="889" alt="diagrama_inmobiliaria drawio (1)" src="https://github.com/user-attachments/assets/3d5e1eb7-238c-4cac-8550-50a838797429" />
