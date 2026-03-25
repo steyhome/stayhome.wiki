@@ -88,7 +88,7 @@
 | NFR5    | Responsive Design (Desktop & Mobile) | Must |
 | NFR6    | Intuitive User Interface | Must |
 
-#### 4. Requirements Specification
+# 4. Requirements Specification
 
 |    ID   |  Functional Requirement/Gestión de Usuarios |    Priority|
 |-----------|-----------|-----------|
