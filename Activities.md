@@ -6,7 +6,7 @@
 |Laura Marin|lauramarin15|Developer|
 |Mateo Cadavid|Mcadavidr2|Developer|
 
-## 2. Product Vision Board
+# 2. Product Vision Board
 
 <table>
   <!-- VISION ROW -->
@@ -48,7 +48,7 @@
   </tr>
 </table>
 
-### 3. Requirements Prioritisation (MoSCoW)
+# 3. Requirements Prioritisation (MoSCoW)
 
 |    ID   |   Functionality / Characteristic |    Priority|
 |-----------|-----------|-----------|
@@ -148,11 +148,11 @@
 
 
 
-##### 5. Flow Diagram
+# 5. Flow Diagram
 
 <img width="1531" height="1222" alt="Untitled Diagram drawio" src="https://github.com/user-attachments/assets/96532b6c-bd9e-4e00-937f-652c91dd27c5" />
 
 
-###### 6. Class Diagram
+# 6. Class Diagram
 
 <img width="1372" height="889" alt="diagrama_inmobiliaria drawio (1)" src="https://github.com/user-attachments/assets/3d5e1eb7-238c-4cac-8550-50a838797429" />
