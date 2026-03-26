@@ -36,3 +36,13 @@
 | Tuesday, March 10 | - Assigned responsibilities and distributed the requirements for the sprint among all team members.<br>- Defined the scope and priorities for the week to ensure alignment across the team.<br>- Focused on planning and task allocation rather than implementing fixes.<br>- Identified pending corrections and improvements, which were scheduled for the following week.<br>- Ensured that all team members clearly understood their tasks and deliverables for the sprint.
 
 
+
+# Weekly 23 - 10 mar 2026
+| Date | Progress |
+|------|-----------|
+| Tuesday, March 17 | - Completed all pending corrections and improvements identified in the previous week.<br>- Refactored key parts of the codebase, including the properties and transactions modules, to improve structure and maintainability.<br>- Fixed remaining bugs and inconsistencies across the system.<br>- Applied final adjustments and optimizations in preparation for delivery.<br>- Ensured overall system stability and readiness for the final submission.
+
+
+<img width="1359" height="599" alt="image" src="https://github.com/user-attachments/assets/e9d9b139-bc4a-4ea0-9fd9-cb47897ba3b8" />
+
+
