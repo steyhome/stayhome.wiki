@@ -37,10 +37,10 @@
 
 
 
-# Weekly 23 - 10 mar 2026
+# Weekly 6 - 23 mar 2026
 | Date | Progress |
 |------|-----------|
-| Tuesday, March 17 | - Completed all pending corrections and improvements identified in the previous week.<br>- Refactored key parts of the codebase, including the properties and transactions modules, to improve structure and maintainability.<br>- Fixed remaining bugs and inconsistencies across the system.<br>- Applied final adjustments and optimizations in preparation for delivery.<br>- Ensured overall system stability and readiness for the final submission.
+| Monday, March 23 | - Completed all pending corrections and improvements identified in the previous week.<br>- Refactored key parts of the codebase, including the properties and transactions modules, to improve structure and maintainability.<br>- Fixed remaining bugs and inconsistencies across the system.<br>- Applied final adjustments and optimizations in preparation for delivery.<br>- Ensured overall system stability and readiness for the final submission.
 
 
 <img width="1359" height="599" alt="image" src="https://github.com/user-attachments/assets/e9d9b139-bc4a-4ea0-9fd9-cb47897ba3b8" />
