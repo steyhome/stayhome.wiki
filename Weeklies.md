@@ -29,4 +29,8 @@
 <img width="453" height="239" alt="image" src="https://github.com/user-attachments/assets/fe470435-c0a2-4481-8abc-a0b277d8d93a" />
 
 
+| Date | Progress |
+|------|-----------|
+| Tuesday, March 10 | - Assigned responsibilities and distributed the requirements for the sprint among all team members.<br>- Defined the scope and priorities for the week to ensure alignment across the team.<br>- Focused on planning and task allocation rather than implementing fixes.<br>- Identified pending corrections and improvements, which were scheduled for the following week.<br>- Ensured that all team members clearly understood their tasks and deliverables for the sprint.
+
 
