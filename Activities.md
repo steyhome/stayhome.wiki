@@ -150,8 +150,6 @@
 
 # 5. Flow Diagram
 
-<img width="1531" height="1222" alt="Untitled Diagram drawio" src="https://github.com/user-attachments/assets/96532b6c-bd9e-4e00-937f-652c91dd27c5" />
-
 ```mermaid
 flowchart TD
     Start([Usuario llega a StayHome]) --> Anon{¿Está autenticado?}
