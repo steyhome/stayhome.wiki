@@ -152,6 +152,88 @@
 
 <img width="1531" height="1222" alt="Untitled Diagram drawio" src="https://github.com/user-attachments/assets/96532b6c-bd9e-4e00-937f-652c91dd27c5" />
 
+```mermaid
+flowchart TD
+    Start([Usuario llega a StayHome]) --> Anon{¿Está autenticado?}
+
+    %% ============ Flujo de visitante ============
+    Anon -- No --> Browse[Explora catálogo<br/>filtros, búsqueda, detalle]
+    Browse --> WantsAction{¿Quiere guardar,<br/>reservar o comprar?}
+    WantsAction -- No --> Browse
+    WantsAction -- Sí --> AuthChoice{¿Tiene cuenta?}
+    AuthChoice -- Sí --> Login[Login<br/>email + contraseña]
+    AuthChoice -- No --> Signup[Signup<br/>elige rol: Client / Owner]
+    Signup --> RoleCreated[Se crea Client u Owner]
+    RoleCreated --> RoleCheck
+    Login --> RoleCheck{¿Qué rol?}
+
+    %% ============ Bifurcación por rol ============
+    Anon -- Sí --> RoleCheck
+    RoleCheck -- Client --> ClientFlow
+    RoleCheck -- Owner --> OwnerFlow
+
+    %% ============ Subgrafo Client ============
+    subgraph ClientFlow [Cliente autenticado]
+        direction TB
+        CDash[Dashboard Client] --> CActions{¿Qué desea hacer?}
+        CActions -- Guardar --> CSave[Agrega a Favoritos<br/>o Wishlist]
+        CActions -- Reservar --> CBook[Selecciona check-in / check-out]
+        CBook --> CBookPending[Booking pendiente]
+        CBookPending --> COwnerReview{Owner aprueba<br/>o rechaza}
+        COwnerReview -- Aprobado --> CBookOk[Booking confirmado<br/>contrato de alquiler generado]
+        COwnerReview -- Rechazado --> CBookNo[Booking rechazado]
+        CBookPending -. cancelable<br/>hasta -5 días .-> CCancel[Cliente cancela]
+        CActions -- Comprar --> CBuy[Envía PurchaseRequest]
+        CBuy --> CBuyReview{Owner acepta<br/>o rechaza}
+        CBuyReview -- Aceptada --> CBuyOk[Contrato de venta<br/>propiedad vendida]
+        CBuyReview -- Rechazada --> CBuyNo[Solicitud rechazada]
+        CActions -- Contactar --> CMsg[Inicia conversación<br/>con el owner]
+    end
+
+    %% ============ Subgrafo Owner ============
+    subgraph OwnerFlow [Propietario autenticado]
+        direction TB
+        ODash[Dashboard Owner] --> OActions{¿Qué desea hacer?}
+        OActions -- Publicar --> OCreate[Crea propiedad<br/>título, precio, fotos, fechas]
+        OCreate --> OPublished[Propiedad activa en catálogo]
+        OPublished --> OEdit[Edita propiedad o calendario]
+        OPublished --> ODelete[Elimina propiedad]
+        OActions -- Revisar --> OInbox[Recibe solicitudes:<br/>bookings y PurchaseRequests]
+        OInbox --> OBookDec{Revisa booking}
+        OBookDec -- Aprobar --> OBookOk[Booking aprobado<br/>contrato generado]
+        OBookDec -- Rechazar --> OBookNo[Booking rechazado]
+        OInbox --> OBuyDec{Revisa PurchaseRequest}
+        OBuyDec -- Aceptar --> OBuyOk[Venta confirmada]
+        OBuyDec -- Rechazar --> OBuyNo[Solicitud rechazada]
+        OActions -- Conversar --> OChat[Chat con cliente<br/>inbox de conversaciones]
+    end
+
+    %% ============ Flujo transversal: Chat IA ============
+    subgraph AIChat [Asistente IA - transversal]
+        direction TB
+        AIOpen[Click en botón flotante] --> AIPanel[Se abre panel de chat]
+        AIPanel --> AISend[Usuario envía mensaje]
+        AISend --> AIReply[Gemini responde según<br/>idioma activo e historial]
+        AIReply --> AIPanel
+    end
+
+    ClientFlow -.-> AIChat
+    OwnerFlow -.-> AIChat
+
+    %% ============ Estilos ============
+    classDef anonStyle fill:#f5f5f5,stroke:#999,stroke-width:1px
+    classDef authStyle fill:#e1bee7,stroke:#7b1fa2,stroke-width:1px
+    classDef clientStyle fill:#ffe0b2,stroke:#e65100,stroke-width:1px
+    classDef ownerStyle fill:#c8e6c9,stroke:#2e7d32,stroke-width:1px
+    classDef aiStyle fill:#bbdefb,stroke:#1565c0,stroke-width:1px
+
+    class Start,Browse,WantsAction,AuthChoice,Anon anonStyle
+    class Login,Signup,RoleCreated,RoleCheck authStyle
+    class CDash,CActions,CSave,CBook,CBookPending,COwnerReview,CBookOk,CBookNo,CCancel,CBuy,CBuyReview,CBuyOk,CBuyNo,CMsg clientStyle
+    class ODash,OActions,OCreate,OPublished,OEdit,ODelete,OInbox,OBookDec,OBookOk,OBookNo,OBuyDec,OBuyOk,OBuyNo,OChat ownerStyle
+    class AIOpen,AIPanel,AISend,AIReply aiStyle
+```
+
 
 # 6. Class Diagram
 
