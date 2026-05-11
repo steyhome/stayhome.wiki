@@ -155,4 +155,116 @@
 
 # 6. Class Diagram
 
-<img width="1372" height="889" alt="diagrama_inmobiliaria drawio (1)" src="https://github.com/user-attachments/assets/3d5e1eb7-238c-4cac-8550-50a838797429" />
+```mermaid
+classDiagram
+    %% ====== Identity ======
+    class User {
+        +email: EmailField
+        +phone: CharField
+        +registration_date: DateTimeField
+        +role() str
+    }
+    class Client {
+        +user: OneToOneField
+    }
+    class Owner {
+        +user: OneToOneField
+    }
+    User "1" -- "0..1" Client : rol client
+    User "1" -- "0..1" Owner : rol owner
+
+    %% ====== Catalog ======
+    class Property {
+        +owner: ForeignKey
+        +title: CharField
+        +description: TextField
+        +city: CharField
+        +address: CharField
+        +price: DecimalField
+        +listing_type: CharField
+        +rooms: IntegerField
+        +bathrooms: IntegerField
+        +guests_capacity: IntegerField
+        +active_listing: BooleanField
+    }
+    class SavedProperty {
+        +user: ForeignKey
+        +property_obj: ForeignKey
+        +category: CharField
+        +category() str
+    }
+    User "1" --> "0..*" Property : publica
+    User "1" --> "0..*" SavedProperty : guarda
+    Property "1" --> "0..*" SavedProperty
+
+    %% ====== Transactions ======
+    class RentalApplication {
+        +client: ForeignKey
+        +property: ForeignKey
+        +status: CharField
+        +desired_start_date: DateField
+    }
+    class Booking {
+        +application: OneToOneField
+        +property: ForeignKey
+        +client: ForeignKey
+        +check_in: DateField
+        +check_out: DateField
+        +status: CharField
+        +nights() int
+        +total_price() decimal
+    }
+    class PurchaseRequest {
+        +property: ForeignKey
+        +client: ForeignKey
+        +status: CharField
+    }
+    class Contract {
+        +application: OneToOneField
+        +property: ForeignKey
+        +client: ForeignKey
+        +type: CharField
+        +status: CharField
+        +total_value: DecimalField
+    }
+    Client "1" --> "0..*" RentalApplication : solicita
+    Property "1" --> "0..*" RentalApplication
+    RentalApplication "1" --> "0..1" Booking : genera
+    RentalApplication "1" --> "0..1" Contract : firma
+    Client "1" --> "0..*" PurchaseRequest : compra
+    Property "1" --> "0..*" PurchaseRequest
+
+    %% ====== Communication ======
+    class Conversation {
+        +property: ForeignKey
+        +buyer: ForeignKey
+        +owner: ForeignKey
+        +created_at: DateTimeField
+        +updated_at: DateTimeField
+        +is_participant() bool
+    }
+    class Message {
+        +conversation: ForeignKey
+        +sender: ForeignKey
+        +content: TextField
+        +is_read: BooleanField
+    }
+    Property "1" --> "0..*" Conversation : sobre
+    Conversation "1" --> "0..*" Message : contiene
+
+    %% ====== AI Assistant ======
+    class AssistantSession {
+        +session_id: UUIDField
+        +user: ForeignKey
+        +created_at: DateTimeField
+        +updated_at: DateTimeField
+    }
+    class AssistantMessage {
+        +session: ForeignKey
+        +role: CharField
+        +content: TextField
+        +created_at: DateTimeField
+    }
+    User "1" --> "0..*" AssistantSession : conversa con IA
+    AssistantSession "1" --> "0..*" AssistantMessage : contiene
+```
